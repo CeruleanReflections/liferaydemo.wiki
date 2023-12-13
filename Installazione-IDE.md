@@ -3,7 +3,7 @@ Gli IDE consigliati per lo sviluppo con Liferay sono due:
 - Liferay Developer Studio;
 
 # Installazione di Intellij IDEA
-1. Scarica Intellij dal [sito ufficiale Jetbrains](https://www.jetbrains.com/idea/download/?section=windows) per scaricare l'ultima versione disponibile.
+1. Puoi scaricare Intellij dal [sito ufficiale Jetbrains](https://www.jetbrains.com/idea/download/?section=windows) per ottenere l'ultima versione disponibile.
 2. Una volta terminato il download, esegui il file scaricato e completa il processo di installazione seguendo le istruzioni a schermo. È sufficiente la Community.
 3. Terminata l'installazione, avvia Intellij e configura le impostazioni di base.
 
