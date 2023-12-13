@@ -3,8 +3,8 @@
 ## Installazione e Configurazione di Liferay
 1. [Installazione JDK](https://github.com/CeruleanReflections/liferaydemo/wiki/Configurazione-JDK)
 2. [Configurazione PostgreSQL e DBeaver](https://github.com/CeruleanReflections/liferaydemo/wiki/Configurazione-PostgreSQL-e-DBeaver)
-3. [Configurazione Liferay](https://github.com/CeruleanReflections/liferaydemo/wiki/Configurazione-Liferay)
-4. [Installazione IDE](https://github.com/CeruleanReflections/liferaydemo/wiki/Installazione-IDE)
+3. [Installazione IDE](https://github.com/CeruleanReflections/liferaydemo/wiki/Installazione-IDE)
+4. [Configurazione IDE](https://github.com/CeruleanReflections/liferaydemo/wiki/Configurazione-Liferay)
 
 ## Bundle, Gradle Wrapper, Service Builder
 1. [Liferay Bundles](https://github.com/CeruleanReflections/liferaydemo/wiki/Bundle-Liferay)
