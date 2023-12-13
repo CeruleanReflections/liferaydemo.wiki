@@ -1,0 +1,1 @@
+Questa wiki si occupa del setup, della configurazione e della documentazione di Liferay.
