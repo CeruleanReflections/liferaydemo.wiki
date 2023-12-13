@@ -1,7 +1,7 @@
 # Come Configurare la JDK per Liferay
 
 ## Passo 1: Scarica JDK 8 o JDK 11
-È consigliato scaricare JDK 8 per l'installazione di Liferay. Puoi trovare la versione più recente della JDK 8 [qui](https://www.oracle.com/it/java/technologies/javase/javase8u211-later-archive-downloads.html) o la versione più recente della JDK 11 [qui](https://www.oracle.com/it/java/technologies/javase/jdk11-archive-downloads.html).
+È consigliato scaricare JDK 8 per l'installazione di Liferay. Puoi trovare la versione più recente del JDK 8 [qui](https://www.oracle.com/it/java/technologies/javase/javase8u211-later-archive-downloads.html) o la versione più recente del JDK 11 [qui](https://www.oracle.com/it/java/technologies/javase/jdk11-archive-downloads.html).
 
 ## Passo 2: Installa JDK
 Dopo aver scaricato JDK 8 o 11, esegui il programma di installazione e segui le istruzioni per completare l'installazione.
