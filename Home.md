@@ -1,4 +1,4 @@
-# Liferay Wiki
+# Guida all'installazione, alla configurazione e allo sviluppo con Liferay.
 
 ## Installazione e Configurazione di Liferay
 1. [Installazione JDK](https://github.com/CeruleanReflections/liferaydemo/wiki/Configurazione-JDK)
