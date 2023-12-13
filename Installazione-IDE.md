@@ -9,8 +9,8 @@ Gli IDE consigliati per lo sviluppo con Liferay sono due:
 
 ### Installazione del Plugin Liferay per Intellij IDEA
 1. Apri il menù File, clicca su Settings e successivamente seleziona Plugin dal menù laterale disponibile sulla sinistra.
-2. Nella nuova schermata aperta, assicurati che sia selezionata l'opzione Marketplace quindi inserisci "Liferay" nel campo di ricerca.
-3. Clicca il pulsante Install di colore verde per installare il plugin.
+2. Nella nuova schermata aperta, assicurati che sia selezionato il Marketplace quindi inserisci "Liferay" nel campo di ricerca.
+3. Una volta trovato il plugin, clicca il pulsante Install di colore verde per installarlo.
 4. Una volta terminata l'installazione sarà possibile creare progetti Liferay con Gradle o Maven.
 
 
