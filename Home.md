@@ -11,4 +11,7 @@
 2. [Gradle Wrapper](https://github.com/CeruleanReflections/liferaydemo/wiki/Gradle-Wrapper)
 3. [Service Builder](https://github.com/CeruleanReflections/liferaydemo/wiki/Service-Builder)
 
+## Gestione progetti Liferay
+1. [Creazione progetto con Intellij IDEA](https://github.com/CeruleanReflections/liferaydemo/wiki/Creare-un-progetto-Liferay-con-Intellij-IDEA)
+
 ## Problemi noti
