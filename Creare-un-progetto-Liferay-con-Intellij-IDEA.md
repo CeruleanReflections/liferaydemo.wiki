@@ -42,11 +42,16 @@ Una volta terminata l'installazione del bundle, possiamo lanciare il nostro serv
 #
 jdbc.default.driverClassName=org.postgresql.Driver
 jdbc.default.url=jdbc:postgresql://localhost/nomeDatabase?useUnicode=true&characterEncoding=UTF-8&useFastDateParsing=false
-jdbc.default.username=nomeUtente**
-jdbc.default.password=password**
+jdbc.default.username=nomeUtente
+jdbc.default.password=password
 ```
-**Importante:** nomeUtente, password e nomeDatabase sono quelli che avete impostato durante la vostra configurazione di PostgreSQL.
+**Importante:** **nomeUtente**, **password** e **nomeDatabase** sono quelli che avete impostato durante la vostra configurazione di PostgreSQL.
 
+Siamo ora pronti a lanciare il server e procedere alla prima configurazione del portale Liferay.
+
+**Nota**: Una volta lanciato il server, il terminale ci segnalerà il corretto funzionamento di PostgreSQL con la seguente linea:
+
+`YYYY-MM-DD HH:mm:ss.xxx INFO  [main][DialectDetector:144] Using dialect org.hibernate.dialect.PostgreSQL10Dialect for PostgreSQL 16.1`
 
 ## Prima configurazione
 
