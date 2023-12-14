@@ -31,12 +31,29 @@ Una volta terminata l'installazione del bundle, possiamo lanciare il nostro serv
 5. Possiamo ora lanciare il server selezionandolo dalla lista **"Run/Debug Configurations"** di Intellij IDEA.
 6. Una volta lanciato il server, sarà possibile visualizzare la pagina iniziale di Liferay utilizzando un browser e andando all'indirizzo `localhost:8080`.
 
+## Impostare PostgreSQL per la gestione dei database
+È possibile impostare PostgreSQL per gestire i database Liferay in modo molto semplice. 
+
+1. Innanzitutto, assicuriamoci di aver installato PostgreSQL e creato il nostro database come indicato [qui](https://github.com/CeruleanReflections/liferaydemo/wiki/Configurazione-PostgreSQL-e-DBeaver).
+2. Ci basterà ora segnalare a Liferay di utilizzare PostgreSQL per la gestione dei database. Per farlo, sarà sufficiente inserire all'interno del file **bundles/portal-ext.properties** il seguente codice: 
+
+```properties
+# PostgreSQL
+#
+jdbc.default.driverClassName=org.postgresql.Driver
+jdbc.default.url=jdbc:postgresql://localhost/nomeDatabase?useUnicode=true&characterEncoding=UTF-8&useFastDateParsing=false
+jdbc.default.username=nomeUtente**
+jdbc.default.password=password**
+```
+**Importante:** nomeUtente, password e nomeDatabase sono quelli che avete impostato durante la vostra configurazione di PostgreSQL.
+
+
 ## Prima configurazione
 
-Una volta aperta la pagina `localhost:8080` dovremo completare la configurazione iniziale di Liferay inserendo gli opportuni dati. Una volta fatto, basterà cliccare sul pulsante **Finish Configuration**.
+Una volta aperta la pagina `localhost:8080` dovremo completare la configurazione iniziale di Liferay inserendo gli opportuni dati. Una volta fatto, basterà cliccare sul pulsante **Finish Configuration**. Accettiamo i termini di utilizzo cliccando sul pulsante **I Agree**.
 
-**Importante**: Questi dati verranno salvati nel file **bundles/portal-setup-wizard.properties**.
+Dovremo ora impostare una password. La password non ha dei requisiti specifici per cui è consigliato usarne una semplice in fase di test. Nell'ultima schermata, dovremo impostare una domanda per il recupero della password precedentemente impostata.
 
-## Impostare PostgreSQL per la gestione dei database
+Una volta terminata la configurazione, ci troveremo sulla pagina iniziale del nostro server Liferay. Se avremo completato la procedura di configurazione, saremo già connessi come amministratore. 
 
-
+**Importante**: Alcuni di questi dati verranno salvati nel file **bundles/portal-setup-wizard.properties**.
