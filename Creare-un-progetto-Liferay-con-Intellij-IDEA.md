@@ -27,5 +27,16 @@ Una volta terminata l'installazione del bundle, possiamo lanciare il nostro serv
 1. Dal menù Run di Intellij, clicca sulla voce Edit Configurations.
 2. Clicca sull'icona col simbolo + e seleziona **"Liferay Server"** dalla finestra che si apre.
 3. Se non è già spuntato, spunta l'opzione **"Developer Mode(portal-developer.properties)"** quindi clicca su OK.
+4. Prima di lanciare il server, è opportuno assicurarsi che le impostazioni di configurazione iniziali siano attive. Per farlo sarà sufficiente aprire il file **bundles/portal-setup-wizard.properties** con un doppio click e cambiare `setup.wizard.enabled=false` in `setup.wizard.enabled=true. 
+5. Possiamo ora lanciare il server selezionandolo dalla lista **"Run/Debug Configurations"** di Intellij IDEA.
+6. Una volta lanciato il server, sarà possibile visualizzare la pagina iniziale di Liferay utilizzando un browser e andando all'indirizzo `localhost:8080`.
+
+## Prima configurazione
+
+Una volta aperta la pagina `localhost:8080` dovremo completare la configurazione iniziale di Liferay inserendo gli opportuni dati. Una volta fatto, basterà cliccare sul pulsante **Finish Configuration**.
+
+**Importante**: Questi dati verranno salvati nel file **bundles/portal-setup-wizard.properties**.
+
+## Impostare PostgreSQL per la gestione dei database
 
 
