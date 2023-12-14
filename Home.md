@@ -15,3 +15,4 @@
 1. [Creazione progetto con Intellij IDEA](https://github.com/CeruleanReflections/liferaydemo/wiki/Creare-un-progetto-Liferay-con-Intellij-IDEA)
 
 ## Problemi noti
+1. [Problemi noti e troubleshooting](https://github.com/CeruleanReflections/liferaydemo/wiki/Problemi-noti-e-troubleshooting)
