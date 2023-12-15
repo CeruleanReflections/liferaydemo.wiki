@@ -3,6 +3,11 @@ Liferay è stato ideato per sfruttare al massimo i moduli OSGi e la loro dinamic
 
 Questi moduli OSGi, anche detti bundle, sono dei programmi indipendenti con un loro ciclo di vita. Vengono eseguiti all'interno di un ambiente di runtime OSGi chiamato **Container**.
 
+Liferay utilizza generalmente tre tipi di moduli:
+1. **Modulo API**:  definisce i contratti e le interfacce.
+2. **Modulo Service**: implementa concretamente le funzioni dell'interfaccia.
+3. **Modulo Client**: che utilizza l'API.
+
 ## Ciclo di vita di un bundle
 OSGi è una piattaforma dinamica per la quale ogni bundle può essere installato, avviato, aggiornato, fermato e disinstallato in ogni momento durante la sua esecuzione.
 
@@ -18,12 +23,14 @@ Di conseguenza, un bundle può trovarsi in uno dei seguenti stati una volta lanc
 
 
 ## Contenuto di un bundle
-Ogni bundle è composto da un file JAR e un **MANIFEST.MF** che contiene delle informazioni OSGi specifiche. Le informazioni inserite all'interno del MANIFEST.MF vengono estrapolate da un file di descrizione del bundle chiamato **bnd.bnd**. 
+Ogni bundle è composto da un file JAR, che contiene le classi Java e il codice dei nostri moduli, e un **MANIFEST.MF** che contiene delle informazioni OSGi specifiche. Le informazioni inserite all'interno del MANIFEST.MF vengono estrapolate da un file di descrizione del bundle chiamato **bnd.bnd**. 
 
 Ogni bundle ha un identificatore univoco formato dal **Bundle-SymbolicName** e dal **Bundle-Name**. 
 
 Le informazioni contenute all'interno del file **bnd.bnd** sono le seguenti:
-- **Bundle-SymbolicName**: viene generalmente scelto utilizzato la convenzione per i nomi dei package di Java, al fine di garantire l'univocità del bundle ed evitare conflitti.
+- **Bundle-SymbolicName**: viene generalmente scelto utilizzando la convenzione per i nomi dei package di Java, al fine di garantire l'univocità del bundle ed evitare conflitti.
 - **Bundle-Name**: il nome del bundle.
 - **Bundle-Version**: generalmente nel formato x.x.x.x, indica la versione attuale del bundle.
 - **Export-Package**: specifica che il package è visibile e può essere utilizzato da altri bundle.
+
+# Creazione di un modulo con IntelliJ IDEA
