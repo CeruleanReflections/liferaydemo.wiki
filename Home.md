@@ -13,7 +13,8 @@
 4. [Gogo Shell](https://github.com/CeruleanReflections/liferaydemo/wiki/Gogo-Shell)
 
 ## Gestione progetti Liferay
-1. [Creazione progetto con Intellij IDEA](https://github.com/CeruleanReflections/liferaydemo/wiki/Creare-un-progetto-Liferay-con-Intellij-IDEA)
+1. [Creazione progetto con IntelliJ IDEA](https://github.com/CeruleanReflections/liferaydemo/wiki/Creare-un-progetto-Liferay-con-Intellij-IDEA)
+2. [Creazione dei moduli con IntelliJ IDEA](https://github.com/CeruleanReflections/liferaydemo/wiki/Creazione-dei-moduli-con-IntelliJ-IDEA)
 
 ## Problemi noti
 1. [Problemi noti e troubleshooting](https://github.com/CeruleanReflections/liferaydemo/wiki/Problemi-noti-e-troubleshooting)
