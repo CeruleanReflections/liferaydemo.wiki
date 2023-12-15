@@ -10,6 +10,7 @@
 1. [Liferay Bundles](https://github.com/CeruleanReflections/liferaydemo/wiki/Bundle-Liferay)
 2. [Gradle Wrapper](https://github.com/CeruleanReflections/liferaydemo/wiki/Gradle-Wrapper)
 3. [Service Builder](https://github.com/CeruleanReflections/liferaydemo/wiki/Service-Builder)
+4. [Gogo Shell](https://github.com/CeruleanReflections/liferaydemo/wiki/Gogo-Shell)
 
 ## Gestione progetti Liferay
 1. [Creazione progetto con Intellij IDEA](https://github.com/CeruleanReflections/liferaydemo/wiki/Creare-un-progetto-Liferay-con-Intellij-IDEA)
