@@ -34,3 +34,8 @@ Le informazioni contenute all'interno del file **bnd.bnd** sono le seguenti:
 - **Export-Package**: specifica che il package è visibile e può essere utilizzato da altri bundle.
 
 # Creazione di un modulo con IntelliJ IDEA
+## Creazione di un modulo API
+
+## Creazione di un modulo Service
+
+## Creazione di un modulo Client
