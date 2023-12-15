@@ -17,7 +17,7 @@ Di conseguenza, un bundle può trovarsi in uno dei seguenti stati una volta lanc
 **Importante**: È possibile vedere lo stato di un qualsiasi modulo dalla Gogo Shell di Liferay.
 
 
-##Contenuto di un bundle
+## Contenuto di un bundle
 Ogni bundle è composto da un file JAR e un **MANIFEST.MF** che contiene delle informazioni OSGi specifiche. Le informazioni inserite all'interno del MANIFEST.MF vengono estrapolate da un file di descrizione del bundle chiamato **bnd.bnd**. 
 
 Ogni bundle ha un identificatore univoco che consiste in due intestazioni:
