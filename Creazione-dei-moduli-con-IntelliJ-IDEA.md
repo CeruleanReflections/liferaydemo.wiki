@@ -20,7 +20,9 @@ Di conseguenza, un bundle può trovarsi in uno dei seguenti stati una volta lanc
 ## Contenuto di un bundle
 Ogni bundle è composto da un file JAR e un **MANIFEST.MF** che contiene delle informazioni OSGi specifiche. Le informazioni inserite all'interno del MANIFEST.MF vengono estrapolate da un file di descrizione del bundle chiamato **bnd.bnd**. 
 
-Ogni bundle ha un identificatore univoco che consiste in due intestazioni:
+Ogni bundle ha un identificatore univoco formato dal **Bundle-SymbolicName** e dal **Bundle-Name**. 
+
+Le informazioni contenute all'interno del file **bnd.bnd** sono le seguenti:
 - **Bundle-SymbolicName**: viene generalmente scelto utilizzato la convenzione per i nomi dei package di Java, al fine di garantire l'univocità del bundle ed evitare conflitti.
 - **Bundle-Name**: il nome del bundle.
 - **Bundle-Version**: generalmente nel formato x.x.x.x, indica la versione attuale del bundle.
