@@ -8,6 +8,8 @@ Liferay utilizza generalmente tre tipi di moduli:
 2. **Modulo Service**: implementa concretamente le funzioni dell'interfaccia.
 3. **Modulo Client**: che utilizza l'API.
 
+**Importante**: Puoi trovare un approfondimento sugli OSGi [qui]().
+
 ## Ciclo di vita di un bundle
 OSGi è una piattaforma dinamica per la quale ogni bundle può essere installato, avviato, aggiornato, fermato e disinstallato in ogni momento durante la sua esecuzione.
 
