@@ -6,11 +6,12 @@
 3. [Installazione IDE](https://github.com/CeruleanReflections/liferaydemo/wiki/Installazione-IDE)
 4. [Configurazione Liferay Community Edition](https://github.com/CeruleanReflections/liferaydemo/wiki/Configurazione-Liferay-Community-Edition)
 
-## Bundle, Gradle Wrapper, Service Builder, Gogo Shell
+## Bundle, Gradle Wrapper, Service Builder, Gogo Shell, OSGi
 1. [Liferay Bundles](https://github.com/CeruleanReflections/liferaydemo/wiki/Bundle-Liferay)
 2. [Gradle Wrapper](https://github.com/CeruleanReflections/liferaydemo/wiki/Gradle-Wrapper)
 3. [Service Builder](https://github.com/CeruleanReflections/liferaydemo/wiki/Service-Builder)
 4. [Gogo Shell](https://github.com/CeruleanReflections/liferaydemo/wiki/Gogo-Shell)
+5. [OSGi]()
 
 ## Gestione progetti Liferay
 1. [Creazione progetto con IntelliJ IDEA](https://github.com/CeruleanReflections/liferaydemo/wiki/Creare-un-progetto-Liferay-con-Intellij-IDEA)
