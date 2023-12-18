@@ -20,3 +20,17 @@ Le funzionalità del framework sono divise in vari strati:
 * **Servizio/Service**: Fornisce un modello di programmazione consistente, dinamico e conciso per gli sviluppatori di bundle, volto a semplificare lo sviluppo ed il deploy dei **service bundle** attraverso il disaccoppiamento della specifica dall'implementazione. Questo permette agli sviluppatori di vincolarsi ai servizi semplicemente tramite le specifiche di interfaccia, spostando a run-time la selezione dell'implementazione più adeguata a seconda della situazione. Il framework usa questo strato per fornire un meccanismo di estensione detto **hooks**. Gli **hooks** sono servizi che vengono usati dal framework per fornire ulteriori funzionalità. È imperativo avere delle interfacce consistenti in modo da assicurare che le componenti software possono essere scambiate e collegate senza intaccare la stabilità del sistema. Il framework permette ai bundle di selezionare a run-time un'implementazione disponibile attraverso il **service registry**. I bundle possono registrare nuovi servizi, ricevere notifiche sullo stato dei servizi, o cercare servizi esistenti per adattarsi alle capacità del dispositivo attuale. Questa caratteristica del framework fornisce un'elevata dinamicità nella gestione dei bundle, permettendo l'aggiornamento, l'installazione e la modifica degli stessi senza necessità di riavvio del sistema.
 
 ## Life Cycle/Ciclo di vita dei bundle
+OSGi è una piattaforma dinamica per la quale ogni bundle può essere installato, avviato, aggiornato, fermato e disinstallato in ogni momento durante la sua esecuzione.
+
+Di conseguenza, un bundle può trovarsi esclusivamente in uno dei seguenti stati una volta lanciato:
+1. **INSTALLED**: Il bundle è stato correttamente installato ma alcune delle sue dipendenze non sono ancora state soddisfatte. Il bundle necessita di dipendenze che non sono ancora state esportate da altri bundle. 
+2. **RESOLVED**: Tutte le dipendenze sono state soddisfatte ed il bundle è pronto per essere avviato. Questa fase viene saltata se al momento dell'installazione, tutte le dipendenze del bundle sono già soddisfatte. Questo stato indica che il bundle è pronto per essere lanciato o è stato appena terminato.
+3. **STARTING**: Il bundle è in fase di avvio. Viene chiamato un metodo `BundleActivator.start` che obbliga il bundle a rimanere in questo stato finchè non viene restituito. Nel caso in cui si applichi una **lazy activation policy** il bundle resterà in questo stato finchè non verrà attivato.
+4. **ACTIVE**: Il bundle è in esecuzione e le sue funzionalità sono disponibili. Il metodo `BundleActivator.start` è stato chiamato e restituito.
+5. **STOPPING**: Il bundle è in fase di stop. Il metodo `BundleActivator.stop` è stato chiamato ma non ancora restituito.
+6. **UNINSTALLED**: Il bundle è stato disinstallato e non può cambiare ulteriormente stato.
+
+Quando un bundle viene installato, viene conservato nella memoria persistente del framework e rimane lì fino alla sua disinstallazione. Un bundle viene conservato nella memoria persistente del framework indipendentemente dal fatto di essere avviato o terminato. Un bundle avviato viene lanciato ogni volta che viene lanciato il framework finchè questi non viene esplicitamente terminato.
+
+
+
