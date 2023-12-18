@@ -11,7 +11,7 @@
 2. [Gradle Wrapper](https://github.com/CeruleanReflections/liferaydemo/wiki/Gradle-Wrapper)
 3. [Service Builder](https://github.com/CeruleanReflections/liferaydemo/wiki/Service-Builder)
 4. [Gogo Shell](https://github.com/CeruleanReflections/liferaydemo/wiki/Gogo-Shell)
-5. [OSGi]()
+5. [OSGi](https://github.com/CeruleanReflections/liferaydemo/wiki/OSGi)
 
 ## Gestione progetti Liferay
 1. [Creazione progetto con IntelliJ IDEA](https://github.com/CeruleanReflections/liferaydemo/wiki/Creare-un-progetto-Liferay-con-Intellij-IDEA)
