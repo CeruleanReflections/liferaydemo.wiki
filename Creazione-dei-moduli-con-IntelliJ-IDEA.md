@@ -43,5 +43,10 @@ Nell'interfaccia API il nostro obiettivo è quello di definire le funzionalità 
 **Attenzione**: L'interfaccia, in quanto tale, rappresenta solamente lo scheletro di funzionamento del portlet. Le funzioni verranno implementate dal Service.
 
 ## Creazione di un modulo Service
+È possibile creare un modulo Service nel nostro progetto Liferay dall'interfaccia di IntelliJ. Basterà andare su File -> New... -> Module... -> Liferay -> Liferay Modules e cliccare Next. Nella nuova schermata, dovremo scegliere Service specificando nel campo **Service Name** l'API che il nostro Service andrà ad implementare. Una volta selezionate tutte le altre impostazioni, sarà necessario aggiungere una dipendenza al file **build.gradle** del modulo Service appena creato, aggiungendo la seguente stringa:
+`compileOnly project(":modules:nome-api")`, sostituendo opportunamente.
+
+**Attenzione**: È importante accertarsi che il **service** specificato nelle property del nostro modulo punti correttamente all'API che vogliamo implementare. 
+
 
 ## Creazione di un modulo Client
