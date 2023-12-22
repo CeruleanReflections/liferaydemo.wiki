@@ -37,6 +37,10 @@ Le informazioni contenute all'interno del file **bnd.bnd** sono le seguenti:
 
 # Creazione di un modulo con IntelliJ IDEA
 ## Creazione di un modulo API
+È possibile creare un modulo API nel nostro progetto Liferay direttamente dall'interfaccia di IntelliJ. Sarà sufficiente andare su File -> New... -> Module... -> Liferay -> Liferay Modules e selezionare Next. Nella finestra che si aprirà, dovremo scegliere **api** e completare i campi richiesti.
+
+Nell'interfaccia API il nostro obiettivo è quello di definire le funzionalità che potremo svolgere all'interno del nostro portlet.
+**Attenzione**: L'interfaccia, in quanto tale, rappresenta solamente lo scheletro di funzionamento del portlet. Le funzioni verranno implementate dal Service.
 
 ## Creazione di un modulo Service
 
