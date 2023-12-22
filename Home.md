@@ -16,7 +16,8 @@
 ## Gestione progetti Liferay
 1. [Creazione progetto con IntelliJ IDEA](https://github.com/CeruleanReflections/liferaydemo/wiki/Creare-un-progetto-Liferay-con-Intellij-IDEA)
 2. [Creazione dei moduli con IntelliJ IDEA](https://github.com/CeruleanReflections/liferaydemo/wiki/Creazione-dei-moduli-con-IntelliJ-IDEA)
-3. [Localizzazione](https://github.com/CeruleanReflections/liferaydemo/wiki/Localizzazione)
+3. [Gestione degli errori](https://github.com/CeruleanReflections/liferaydemo/wiki/Convalida-dei-campi-e-gestione-degli-errori)
+4. [Localizzazione](https://github.com/CeruleanReflections/liferaydemo/wiki/Localizzazione)
 
 ## Problemi noti
 1. [Problemi noti e troubleshooting](https://github.com/CeruleanReflections/liferaydemo/wiki/Problemi-noti-e-troubleshooting)
