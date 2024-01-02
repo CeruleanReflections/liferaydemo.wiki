@@ -1,4 +1,4 @@
-# Localizzazione
+# Portlet Localization e utilizzo delle language properties
 Con Liferay, è molto semplice eseguire la traduzione del nostro portlet in varie lingue. 
 La traduzione delle componenti avviene attraverso delle **Language keys**, parole chiave che possiamo usare per denominare degli elementi dell'interfaccia del nostro portlet in maniera univoca. Ogni qualvolta utilizzeremo una di quelle parole chiave, Liferay andrà a cercare all'interno del file **Language.properties** attualmente attivo, la stringa assegnata a quella specifica parola chiave. L'insieme dei file Language.properties di un modulo è detto **Resource Bundle** ed è visibile, a meno che diversamente specificato, all'interno del modulo stesso.
 
