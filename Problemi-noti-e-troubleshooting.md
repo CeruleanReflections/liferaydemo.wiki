@@ -12,6 +12,9 @@ Alcuni moduli possono utilizzare diversi file .jsp. E' possibile importare il fi
 ### Errori legati alla visibilità delle variabili nei file .jsp
 Nel caso in cui si richieda l'accesso ad una variabile privata di una classe tramite file .jsp, è necessario dichiarare dei metodi di accesso pubblici alle variabili (getter).
 
+### Errori legati alla visualizzazione degli elementi nei file .jsp
+Per poter visualizzare le date (Date) all'interno delle tabelle è necessario includere `<%@ taglib prefix="fmt" uri="http://java.sun.com/jsp/jstl/fmt" %>` all'interno del file init.jsp.
+
 ### Errori legati al ciclo di vita dei moduli gestiti da Gradle.
 
 1. Liferay consente di vedere a runtime i cambiamenti apportati durante la compilazione nel caso in cui la struttura delle classi non viene toccata. È sempre, comunque, consigliato effettuare una **Clean** e di eseguire nuovamente una **Build** per avere un processo più pulito.
